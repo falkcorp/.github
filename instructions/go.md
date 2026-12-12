@@ -1,11 +1,9 @@
 <!-- file: instructions/go.md -->
-<!-- version: 1.4.0 -->
 <!-- guid: 6a15e7db-6d51-493a-87a6-6f4fe14a7f84 -->
-<!-- last-edited: 2026-09-01 -->
 
 # Go Coding Standards
 
-See [file-headers.md](file-headers.md) for mandatory version header rules.
+See [file-headers.md](file-headers.md) for the mandatory file header rules.
 
 ## Go version policy
 
@@ -347,12 +345,10 @@ Every `.go` file starts with:
 
 ```go
 // file: internal/package/filename.go
-// version: 1.2.3
 // guid: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-// last-edited: YYYY-MM-DD
 ```
 
-Bump version and update `last-edited` on every change.
+No `version:` or `last-edited:` line (see file-headers.md).
 
 ## General rules
 

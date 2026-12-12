@@ -1,24 +1,20 @@
 <!-- file: instructions/typescript.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 9e6514a2-a628-4557-a572-765b551f0505 -->
-<!-- last-edited: 2026-08-10 -->
 
 # TypeScript / React Coding Standards
 
-See [file-headers.md](file-headers.md) for mandatory version header rules.
+See [file-headers.md](file-headers.md) for the mandatory file header rules.
 
 ## File headers
 
-TypeScript/TSX files use HTML comment format:
+TypeScript/TSX files use line comments, with `file` and `guid` only:
 
 ```typescript
-<!-- file: web/src/components/MyComponent.tsx -->
-<!-- version: 1.2.3 -->
-<!-- guid: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx -->
-<!-- last-edited: YYYY-MM-DD -->
+// file: web/src/components/MyComponent.tsx
+// guid: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 ```
 
-Bump version and update `last-edited` on every change.
+No `version:` or `last-edited:` line.
 
 ## General rules
 

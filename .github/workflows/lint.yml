@@ -1,13 +1,11 @@
 # file: .github/workflows/lint.yml
-# version: 1.0.0
 # guid: 38935c04-3904-468d-b806-7154e9d8efb5
-# last-edited: 2026-08-09
 
 name: Lint
 
 # This repository had no CI at all until this workflow. It publishes the
 # org-wide coding standards to 45 repositories while never having checked its
-# own files against any of them -- including the four-line file header rule
+# own files against any of them -- including the file header rule
 # that `instructions/file-headers.md` defines and that none of its own files
 # carried.
 on:

@@ -1,7 +1,5 @@
 <!-- file: templates/executive-summary.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: d66beaa1-7efa-4dc2-ae01-6083b9238695 -->
-<!-- last-edited: 2026-08-09 -->
 
 # Executive summary template
 
@@ -64,7 +62,7 @@ one-section-per-change would bury the story.
    and a month that produced one careless line can cost more than it delivered.
 
 Formatting: wrap prose at 80 columns, and bold the load-bearing sentence in a
-long paragraph so the document can be skimmed. Carry the standard four-line
+long paragraph so the document can be skimmed. Carry the standard two-line
 file header — unlike changelog and TODO fragments, executive summaries are
 ordinary documents and the header rule applies.
 
@@ -76,21 +74,17 @@ docs/executive-summaries/<YYYY-MM-DD>-<short-slug>-executive-summary.md
 
 The date is the period the summary covers — for a roundup, its start or end,
 chosen consistently within a repository — **not** the day it was last touched.
-Put the real write date in `last-edited:`.
 
 **Updating an existing summary is the norm, not the exception.** When work
 continues on the same subject, edit the existing file rather than adding a
-second one: bump `version:` (minor for new material, patch for corrections),
-refresh `last-edited:`, and extend the `**Shipped:**` range. **The filename
+second one and extend the `**Shipped:**` range. **The filename
 never changes.** A reader should be able to follow one subject in one file.
 
 ## Scaffold — single change
 
 ````markdown
 <!-- file: docs/executive-summaries/YYYY-MM-DD-slug-executive-summary.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: GENERATE-A-NEW-UUID -->
-<!-- last-edited: YYYY-MM-DD -->
 
 # A title that states the problem in human terms
 
@@ -116,9 +110,7 @@ State the limits of the work plainly — what it does not cover, and why.
 
 ````markdown
 <!-- file: docs/executive-summaries/YYYY-MM-DD-slug-executive-summary.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: GENERATE-A-NEW-UUID -->
-<!-- last-edited: YYYY-MM-DD -->
 
 # Executive Summary: <period or wave name>
 
