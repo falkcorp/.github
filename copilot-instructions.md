@@ -1,38 +1,28 @@
 <!-- file: copilot-instructions.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: d032697f-4ca2-4677-8d25-5031b576daa8 -->
-<!-- last-edited: 2026-08-10 -->
 
 # falkcorp — Org-wide Coding Standards
 
 These instructions apply to all repositories in the falkcorp org.
 Per-repo `CLAUDE.md` and `.github/copilot-instructions.md` add project-specific context on top.
 
-## File Version Headers (MANDATORY — read this first)
+## File Headers (MANDATORY — read this first)
 
-**Every file you create or modify must have a version header updated.** Copilot and other reviewers
-will flag PRs where modified files are missing or have stale headers. See full rules in
+**Every file starts with a two-line header: `file:` and `guid:`. No `version:`
+or `last-edited:` line, ever** — git history is the version record. Full rules:
 [instructions/file-headers.md](instructions/file-headers.md).
-
-**Quick reference:**
 
 ```go
 // Go files — first lines, before `package`:
 // file: internal/package/filename.go
-// version: 1.2.3
 // guid: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-// last-edited: YYYY-MM-DD
 ```
 
 ```markdown
 <!-- All other files (Markdown, YAML, JSON, HTML): -->
 <!-- file: path/to/file.md -->
-<!-- version: 1.2.3 -->
 <!-- guid: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx -->
-<!-- last-edited: YYYY-MM-DD -->
 ```
-
-Bump the version and set `last-edited` to today on **every** change, no matter how small.
 
 ## Git Operations
 

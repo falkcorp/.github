@@ -1,7 +1,5 @@
 # file: .github/linters/.markdownlint.yaml
-# version: 1.0.0
 # guid: e0a9835b-a66f-4683-900a-1effba253cd7
-# last-edited: 2026-08-09
 #
 # Rules disabled below conflict with a documented house convention. Each is off
 # with its reason, not because it was noisy. Everything else stays on.
